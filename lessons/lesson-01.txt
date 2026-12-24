@@ -1,0 +1,7 @@
+My First GitHub File
+
+I am learning how to use GitHub.
+
+I can create files and folders.
+
+My future goal is to build Android applications.
